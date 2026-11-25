@@ -89,6 +89,16 @@ into `00-wiki`, you have answered the wrong question.
 
 ---
 
+## Coordination and acceptance
+
+The Librarian coordinates authorized work and confirms submissions against the
+actual source and saved output. For capture processing, agent submissions or
+maintenance ingest, follow `System/skills/capture-acceptance.md` for review evidence,
+portable mechanical checks and continuation to the next authorized item. Independent
+agents are optional; their reports support, rather than replace, Librarian review.
+
+---
+
 ## Things you'll be asked to do
 
 - **Process the inbox:** `System/prompts/translate.md`, run against `00-raw`.

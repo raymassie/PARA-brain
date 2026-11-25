@@ -86,6 +86,13 @@ and verify reading in the context that will actually run it. Permission for an
 interactive app is not proof of access for a terminal or scheduled process.
 No permissions are granted or changed by these files.
 
+## Capture acceptance
+
+`check-capture.py` is an optional, read-only Python 3.9+ helper that works without
+Git or local configuration. See `System/skills/capture-acceptance.md` for its
+manifest, invocation and explicit semantic limits. It supports the Librarian's
+review; a mechanical PASS alone does not accept a capture or authorize a write.
+
 ## Verification
 
 ```sh

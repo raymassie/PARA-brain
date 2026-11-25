@@ -7,6 +7,7 @@ tools. They are not globally installed skills and do not schedule agents.
 | Ask for | What it does | Recipe |
 |---|---|---|
 | Help customize my vault | Save optional local preferences and explain capabilities | `System/prompts/setup.md` |
+| Verify a filed capture / Review an agent submission | Librarian acceptance with source comparison and optional read-only mechanical checks | `System/skills/capture-acceptance.md` |
 | Process the inbox | File useful notes, index them, preserve originals in the raw archive | `System/prompts/translate.md` |
 | Morning brief / What matters today | Evidence-backed priorities and open loops; calendar optional | `System/skills/morning-brief.md` |
 | Calendar sync / Plan today | Compare an authorized schedule with stated intentions | `System/skills/calendar-sync.md` |

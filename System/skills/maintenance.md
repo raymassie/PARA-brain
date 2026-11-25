@@ -21,7 +21,9 @@ authorization rather than asking again for each routine step.
    first. Leave unreadable captures and ambiguous duplicates in place with a
    specific reason, continuing independent items. Verify each source's full
    substantive coverage, filed destination, index links, and collision-safe raw
-   archive move before starting another source.
+   archive move before starting another source. Use
+   `System/skills/capture-acceptance.md` to review submissions and record acceptance;
+   after PASS, continue the next eligible item in the authorized batch.
 3. Apply only authorized, verifiable repairs: an unambiguous broken link in a
    live note, an omitted index entry, or metadata supported by actual evidence.
    Repair substantive source omissions against the preserved raw. Distinguish

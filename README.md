@@ -32,6 +32,31 @@ report runners need their own configured command and return reports only; they
 do not fix the vault or process the inbox. Including the tools starts no scheduled
 work. See the [tool setup](System/scripts/README.md) before using them.
 
+## Librarian review and follow-through
+
+The Librarian coordinates an authorized capture batch, checks the saved result
+against the actual source, and continues to the next eligible item after acceptance.
+A separate checker can review difficult submissions when available; the Librarian
+still confirms the output and evidence. Working alone uses a distinct self-review
+pass. Source preservation, PARA filing and existing approval boundaries remain in
+[Librarian.md](Librarian.md).
+
+[Capture acceptance](System/skills/capture-acceptance.md) covers source coverage,
+prior-note preservation, collision-safe archiving, topic indexes and Home review.
+Its optional Python 3.9+ helper works without Git:
+
+```sh
+python3 -B System/scripts/check-capture.py --vault /path/to/vault --manifest /path/to/capture.json
+```
+
+Prepare the manifest from the actual before-state using the linked recipe. The
+helper reads files and reports mechanical PASS, REVISE or BLOCKED; full-source
+meaning, omitted ideas or table cells, and permission still require human/assistant
+review. It does not file notes or run agents. After a failure, repair within scope
+and recheck; record an exact blocker and continue independent authorized work.
+Review and continuation happen in the active Librarian session; no background
+worker or schedule is enabled.
+
 ## Setup
 
 1. Copy this whole folder. It's your vault.
@@ -109,10 +134,9 @@ Updating a vault does not itself authorize a commit or push.
 Operational files formerly at root `prompts/`, `templates/`, and `scripts/` now
 live under `System/`. Update local pointers and launcher paths when merging this
 setup, preserving clipper-local settings and root owner preferences. See
-[System's migration notes](System/README.md#updating-an-existing-copy). Compatibility
-pointers retain the old prompt-menu and sealed archive-guide entry paths; they
-contain no duplicate workflow rules. Do not rename a working vault's content
-folders or replace its Home status as part of this setup change.
+[System's migration notes](System/README.md#updating-an-existing-copy). Update old
+root-level prompt references to their current `System/prompts/` paths. Do not
+rename a working vault's content folders or replace its Home status as part of this setup change.
 
 ## Folders
 
