@@ -61,14 +61,11 @@ worker or schedule is enabled.
 
 ## Setup
 
-1. Copy this whole folder. It's your vault.
-2. Read [Librarian.md](Librarian.md), the canonical guide. Ask your assistant to follow `System/prompts/setup.md` for optional name, role, and note preferences, saved locally in ignored `config.local.json`. You can keep the shared defaults or skip optional questions. [AGENTS.md](AGENTS.md) is a regular pointer, not a second guide.
-3. Decide how to back up and version your notes. Git is optional; if you choose it, establish the ownership boundaries below before initializing or committing. An agent must not initialize a repository or commit or push without your authorization. Without Git, use explicit status and dated evidence for archive decisions.
-4. Open the folder as an Obsidian vault. The notes are plain markdown and readable anywhere, but `[[wikilinks]]`, backlinks, and graph view are what make `00-wiki` navigable. Logseq, Foam, and Dendron work too. See "Other tools" below.
-5. Give your chosen assistant access to the vault and explicitly ask it to read `AGENTS.md`, `Librarian.md`, and `README.md`, then the prompt for the task. For example: "Read the vault instructions, then follow System/prompts/translate.md to process the inbox." File discovery and read/write access vary by tool; do not assume a filename or an attachment automatically loads the whole vault. If the assistant cannot access a required source or save changes, it should say so rather than claim the task was done.
-6. Set up the included web clipper. It requires [Node.js](https://nodejs.org/) 22+ and a terminal window that stays open while you clip. Install Node.js, then double-click `Start PARA Clipper - macOS.command` or `Start PARA Clipper - Windows.cmd`. The launcher opens Terminal on macOS or Command Prompt on Windows and starts the clipper. On Linux, open a terminal and run `node System/scripts/web-clipper/start.mjs`. First launch prepares its dependencies and opens the setup page in your browser. Drag **Clip to PARA** to your browser’s bookmarks bar. No extension, Obsidian, or AI service is needed for capture.
-
-7. Choose any additional System capabilities from the workflow catalog. For optional report generation, copy `System/assistant.example.json` to ignored `System/assistant.local.json` and configure your own assistant command. Keep owner preferences in root `config.local.json`. Neither file is a shared profile, and no scheduler is enabled by setup.
+Start with the [setup guide](System/guides/setup.md) to open your vault and
+connect an assistant. Use the [usage guide](System/guides/usage.md) for
+capture, filing, projects, and reviews. The
+[Cowork reference](System/guides/obsidian-cowork/advanced.md) covers optional
+OneDrive setup and scheduled reviews.
 
 ## Built-in web capture
 
